@@ -1,0 +1,1 @@
+gazebo_msgs;gazebo_ros;gazebo_plugins;gz-math6;libgazebo-dev;nav_msgs;pluginlib;rclcpp;std_srvs;nav2_costmap_2d;nav2_map_server

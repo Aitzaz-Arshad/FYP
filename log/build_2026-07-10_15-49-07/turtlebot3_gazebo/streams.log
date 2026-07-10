@@ -1,0 +1,261 @@
+[0.050s] Invoking command in '/home/aitzaz/robot_ws/build/turtlebot3_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aitzaz/robot_ws/install/turtlebot3_teleop:/home/aitzaz/robot_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake /home/aitzaz/robot_ws/src/turtlebot3_simulations/turtlebot3_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/aitzaz/robot_ws/install/turtlebot3_gazebo
+[0.061s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.202s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.213s] [33mCMake Warning (dev) at /usr/share/cmake-3.22/Modules/FindPackageHandleStandardArgs.cmake:438 (message):
+[0.213s]   The package name passed to `find_package_handle_standard_args` (PkgConfig)
+[0.213s]   does not match the name of the calling package (gazebo).  This can lead to
+[0.213s]   problems in calling code that expects `find_package` result variables
+[0.213s]   (e.g., `_FOUND`) to follow a certain pattern.
+[0.213s] Call Stack (most recent call first):
+[0.213s]   /usr/share/cmake-3.22/Modules/FindPkgConfig.cmake:99 (find_package_handle_standard_args)
+[0.213s]   /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:72 (include)
+[0.213s]   CMakeLists.txt:23 (find_package)
+[0.213s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.213s] [0m
+[0.238s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[0.269s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[0.270s] -- Looking for ignition-math6 -- found version 6.16.0
+[0.275s] -- Searching for dependencies of ignition-math6
+[0.276s] -- Looking for OGRE...
+[0.283s] -- Found Ogre Ghadamon (1.9.0)
+[0.283s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[0.294s] -- Looking for OGRE_Paging...
+[0.294s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[0.294s] -- Looking for OGRE_Terrain...
+[0.294s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[0.294s] -- Looking for OGRE_Property...
+[0.294s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[0.294s] -- Looking for OGRE_RTShaderSystem...
+[0.295s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[0.295s] -- Looking for OGRE_Volume...
+[0.295s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[0.295s] -- Looking for OGRE_Overlay...
+[0.295s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[79.940s] -- Looking for ignition-math6 -- found version 6.16.0
+[79.940s] -- Looking for ignition-transport8 -- found version 8.2.1
+[79.941s] -- Searching for dependencies of ignition-transport8
+[86.316s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[92.080s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[92.085s] -- Checking for module 'libzmq >= 4'
+[92.100s] --   Found libzmq , version 4.3.4
+[92.140s] -- Checking for module 'uuid'
+[92.153s] --   Found uuid, version 2.37.2
+[92.184s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[92.184s] -- Searching for dependencies of ignition-msgs5
+[99.456s] -- Looking for ignition-math6 -- found version 6.16.0
+[99.462s] -- Checking for module 'tinyxml2'
+[99.474s] --   Found tinyxml2, version 9.0.0
+[99.505s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[99.506s] -- Looking for ignition-common3 -- found version 3.14.0
+[99.506s] -- Searching for dependencies of ignition-common3
+[99.507s] -- Looking for dlfcn.h - found
+[99.507s] -- Looking for libdl - found
+[99.965s] -- Searching for <ignition-common3> component [graphics]
+[99.966s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[99.966s] -- Searching for dependencies of ignition-common3-graphics
+[99.966s] -- Looking for ignition-math6 -- found version 6.16.0
+[99.968s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[99.968s] -- Searching for dependencies of ignition-fuel_tools4
+[108.145s] -- Checking for module 'jsoncpp'
+[108.162s] --   Found jsoncpp, version 1.9.5
+[108.198s] -- Checking for module 'libzip'
+[108.210s] --   Found libzip, version 1.7.3
+[108.240s] -- Looking for ignition-common3 -- found version 3.14.0
+[108.241s] -- Looking for ignition-math6 -- found version 6.16.0
+[108.241s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[108.243s] -- Found gazebo_ros_pkgs: 3.9.0 (/opt/ros/humble/share/gazebo_ros_pkgs/cmake)
+[108.243s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[108.441s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[108.442s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[108.450s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[108.459s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[108.471s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[108.505s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[108.522s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[108.545s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[108.547s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[134.728s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[134.833s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[134.862s] -- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)
+[135.040s] -- Configuring done
+[135.141s] -- Generating done
+[135.151s] -- Build files have been written to: /home/aitzaz/robot_ws/build/turtlebot3_gazebo
+[135.172s] Invoked command in '/home/aitzaz/robot_ws/build/turtlebot3_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aitzaz/robot_ws/install/turtlebot3_teleop:/home/aitzaz/robot_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake /home/aitzaz/robot_ws/src/turtlebot3_simulations/turtlebot3_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/aitzaz/robot_ws/install/turtlebot3_gazebo
+[135.176s] Invoking command in '/home/aitzaz/robot_ws/build/turtlebot3_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aitzaz/robot_ws/install/turtlebot3_teleop:/home/aitzaz/robot_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake --build /home/aitzaz/robot_ws/build/turtlebot3_gazebo -- -j20 -l20
+[135.254s] [35m[1mConsolidate compiler generated dependencies of target traffic_bar_plugin[0m
+[135.255s] [35m[1mConsolidate compiler generated dependencies of target obstacle1[0m
+[135.255s] [35m[1mConsolidate compiler generated dependencies of target obstacle2[0m
+[135.255s] [35m[1mConsolidate compiler generated dependencies of target obstacles[0m
+[135.255s] [35m[1mConsolidate compiler generated dependencies of target traffic_light_plugin[0m
+[135.260s] [35m[1mConsolidate compiler generated dependencies of target turtlebot3_drive[0m
+[135.284s] [ 16%] Built target turtlebot3_drive
+[135.285s] [ 50%] Built target obstacles
+[135.285s] [ 50%] Built target traffic_bar_plugin
+[135.285s] [ 66%] Built target traffic_light_plugin
+[135.286s] [ 83%] Built target obstacle2
+[135.287s] [100%] Built target obstacle1
+[135.301s] Invoked command in '/home/aitzaz/robot_ws/build/turtlebot3_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aitzaz/robot_ws/install/turtlebot3_teleop:/home/aitzaz/robot_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake --build /home/aitzaz/robot_ws/build/turtlebot3_gazebo -- -j20 -l20
+[135.305s] Invoking command in '/home/aitzaz/robot_ws/build/turtlebot3_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aitzaz/robot_ws/install/turtlebot3_teleop:/home/aitzaz/robot_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake --install /home/aitzaz/robot_ws/build/turtlebot3_gazebo
+[135.312s] -- Install configuration: ""
+[135.314s] -- Execute custom install script
+[135.315s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/turtlebot3_drive
+[135.317s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/empty_world.launch.py
+[135.318s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/multi_robot.launch.py
+[135.319s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/multi_spawn_turtlebot3.launch.py
+[135.319s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/my_sim_world.launch.py
+[135.320s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/robot_state_publisher.launch.py
+[135.321s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/spawn_turtlebot3.launch.py
+[135.322s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_autorace_2020.launch.py
+[135.323s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage1.launch.py
+[135.323s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage2.launch.py
+[135.324s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage3.launch.py
+[135.325s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage4.launch.py
+[135.325s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_house.launch.py
+[135.326s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_world.launch.py
+[135.359s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/checker/materials/checker.png
+[135.359s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/checker/materials/scripts/checker.material
+[135.360s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/checker/materials/textures/checker.png
+[135.360s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/checker/model.config
+[135.361s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/checker/model.sdf
+[135.362s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/course/materials/scripts/course.material
+[135.363s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/course/materials/textures/course.png
+[135.363s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/course/model.config
+[135.364s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/course/model.sdf
+[135.364s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_bar/materials/scripts/traffic_bar.material
+[135.365s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_bar/materials/textures/traffic_bar.png
+[135.365s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_bar/model.config
+[135.365s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_bar/model.sdf
+[135.366s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_construction/materials/scripts/traffic_construction.material
+[135.367s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_construction/materials/textures/traffic_construction.png
+[135.367s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_construction/model.config
+[135.368s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_construction/model.sdf
+[135.368s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_intersection/materials/scripts/traffic_intersection.material
+[135.369s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_intersection/materials/textures/traffic_intersection.png
+[135.370s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_intersection/model.config
+[135.370s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_intersection/model.sdf
+[135.371s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_left/materials/scripts/traffic_is_left.material
+[135.372s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_left/materials/textures/traffic_left.png
+[135.373s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_left/model.config
+[135.373s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_left/model.sdf
+[135.374s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/materials/scripts/traffic_light.material
+[135.375s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/materials/textures/traffic_light.png
+[135.376s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/materials/textures/traffic_light_green.png
+[135.376s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/materials/textures/traffic_light_red.png
+[135.377s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/materials/textures/traffic_light_yellow.png
+[135.377s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/model.config
+[135.378s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/model.sdf
+[135.378s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_noentry/materials/scripts/traffic_noentry.material
+[135.378s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_noentry/materials/textures/traffic_noentry.png
+[135.379s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_noentry/model.config
+[135.380s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_noentry/model.sdf
+[135.380s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_parking/materials/scripts/traffic_parking.material
+[135.381s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_parking/materials/textures/traffic_parking.png
+[135.381s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_parking/model.config
+[135.382s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_parking/model.sdf
+[135.382s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_pl_left/materials/scripts/traffic_pl_left.material
+[135.383s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_pl_left/materials/textures/traffic_pl_left.png
+[135.383s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_pl_left/model.config
+[135.384s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_pl_left/model.sdf
+[135.384s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_right/materials/scripts/traffic_right.material
+[135.385s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_right/materials/textures/traffic_right.png
+[135.385s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_right/model.config
+[135.386s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_right/model.sdf
+[135.386s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_stop/materials/scripts/traffic_stop.material
+[135.387s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_stop/materials/textures/traffic_stop.png
+[135.387s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_stop/model.config
+[135.388s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_stop/model.sdf
+[135.388s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_tunnel/materials/scripts/tunnel.material
+[135.389s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_tunnel/materials/textures/tunnel.png
+[135.390s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_tunnel/model.config
+[135.390s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_tunnel/model.sdf
+[135.391s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger/model-1_4.sdf
+[135.391s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger/model.config
+[135.392s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger/model.sdf
+[135.393s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger_cam/model-1_4.sdf
+[135.393s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger_cam/model.config
+[135.394s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger_cam/model.sdf
+[135.395s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/bases/burger_base.stl
+[135.395s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/bases/waffle_base.stl
+[135.396s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/bases/waffle_pi_base.stl
+[135.396s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/burger_base.dae
+[135.397s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/lds.dae
+[135.397s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/r200.dae
+[135.398s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/astra.dae
+[135.398s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/astra.jpg
+[135.399s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/lds.stl
+[135.399s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/r200.dae
+[135.400s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/r200.jpg
+[135.401s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/tire.dae
+[135.401s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/waffle_base.dae
+[135.402s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/waffle_pi_base.dae
+[135.402s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/wheels/left_tire.stl
+[135.403s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/wheels/right_tire.stl
+[135.403s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/model.config
+[135.404s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/goal_box/model.config
+[135.404s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/goal_box/model.sdf
+[135.405s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/inner_walls/model.config
+[135.406s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/inner_walls/model.sdf
+[135.406s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/model.config
+[135.406s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/model.sdf
+[135.406s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle1/model.config
+[135.407s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle1/model.sdf
+[135.407s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle2/model.config
+[135.408s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle2/model.sdf
+[135.409s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacles/model.config
+[135.409s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacles/model.sdf
+[135.410s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/model.config
+[135.410s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/model.sdf
+[135.411s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle/model-1_4.sdf
+[135.411s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle/model.config
+[135.412s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle/model.sdf
+[135.412s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle_pi/model-1_4_.sdf
+[135.413s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle_pi/model.config
+[135.413s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle_pi/model.sdf
+[135.414s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/meshes/hexagon.dae
+[135.414s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/meshes/wall.dae
+[135.415s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model-1_4.sdf
+[135.415s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model.config
+[135.416s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model.sdf
+[135.417s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//rviz/tb3_gazebo.rviz
+[135.418s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/common_properties.urdf
+[135.418s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_burger.urdf
+[135.418s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_burger_cam.urdf
+[135.419s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_waffle.urdf
+[135.419s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_waffle_pi.urdf
+[135.420s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/delivery_env_tb3.world
+[135.421s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/delivery_office.world
+[135.421s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/empty_world.world
+[135.422s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/my_sim_world
+[135.422s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/my_sim_world.world
+[135.423s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/test.world
+[135.423s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_autorace_2020.world
+[135.424s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage1.world
+[135.425s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage2.world
+[135.425s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage3.world
+[135.425s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage4.world
+[135.426s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_house.world
+[135.426s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_world.world
+[135.428s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacle1.hpp
+[135.428s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacle2.hpp
+[135.429s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacles.hpp
+[135.429s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/traffic_bar_plugin.hpp
+[135.429s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/traffic_light_plugin.hpp
+[135.430s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/turtlebot3_drive.hpp
+[135.431s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/ament_index/resource_index/package_run_dependencies/turtlebot3_gazebo
+[135.431s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/ament_index/resource_index/parent_prefix_path/turtlebot3_gazebo
+[135.432s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/ament_prefix_path.sh
+[135.433s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/ament_prefix_path.dsv
+[135.433s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/path.sh
+[135.434s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/path.dsv
+[135.434s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.bash
+[135.435s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.sh
+[135.436s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.zsh
+[135.436s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.dsv
+[135.436s] -- Symlinking: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/package.dsv
+[135.448s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/ament_index/resource_index/packages/turtlebot3_gazebo
+[135.449s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/ament_cmake_export_include_directories-extras.cmake
+[135.449s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/ament_cmake_export_dependencies-extras.cmake
+[135.450s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/turtlebot3_gazeboConfig.cmake
+[135.450s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/turtlebot3_gazeboConfig-version.cmake
+[135.451s] -- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/package.xml
+[135.453s] Invoked command in '/home/aitzaz/robot_ws/build/turtlebot3_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aitzaz/robot_ws/install/turtlebot3_teleop:/home/aitzaz/robot_ws/install/turtlebot3_example:/opt/ros/humble /usr/bin/cmake --install /home/aitzaz/robot_ws/build/turtlebot3_gazebo

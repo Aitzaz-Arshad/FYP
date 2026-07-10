@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/aitzaz/robot_ws/build/gazebo_ros_2d_map/libgazebo_ros_2d_map.so" "/home/aitzaz/robot_ws/build/gazebo_ros_2d_map/libgazebo_ros_2d_map.so" "TARGETS" "gazebo_ros_2d_map" "gazebo_ros_2d_map" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "bin")

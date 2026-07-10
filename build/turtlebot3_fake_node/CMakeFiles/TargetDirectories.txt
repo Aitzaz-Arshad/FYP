@@ -1,0 +1,10 @@
+/home/aitzaz/robot_ws/build/turtlebot3_fake_node/CMakeFiles/uninstall.dir
+/home/aitzaz/robot_ws/build/turtlebot3_fake_node/CMakeFiles/turtlebot3_fake_node_uninstall.dir
+/home/aitzaz/robot_ws/build/turtlebot3_fake_node/CMakeFiles/turtlebot3_fake_node.dir
+/home/aitzaz/robot_ws/build/turtlebot3_fake_node/CMakeFiles/test.dir
+/home/aitzaz/robot_ws/build/turtlebot3_fake_node/CMakeFiles/edit_cache.dir
+/home/aitzaz/robot_ws/build/turtlebot3_fake_node/CMakeFiles/rebuild_cache.dir
+/home/aitzaz/robot_ws/build/turtlebot3_fake_node/CMakeFiles/list_install_components.dir
+/home/aitzaz/robot_ws/build/turtlebot3_fake_node/CMakeFiles/install.dir
+/home/aitzaz/robot_ws/build/turtlebot3_fake_node/CMakeFiles/install/local.dir
+/home/aitzaz/robot_ws/build/turtlebot3_fake_node/CMakeFiles/install/strip.dir
