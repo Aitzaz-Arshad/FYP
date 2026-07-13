@@ -5,6 +5,7 @@
 /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/my_sim_world.launch.py
 /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/robot_state_publisher.launch.py
 /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/spawn_turtlebot3.launch.py
+/home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/test.launch.py
 /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_autorace_2020.launch.py
 /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage1.launch.py
 /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage2.launch.py
@@ -125,6 +126,7 @@
 /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/delivery_env_tb3.world
 /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/delivery_office.world
 /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/empty_world.world
+/home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/fake.world
 /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/my_sim_world
 /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/my_sim_world.world
 /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/test.world
