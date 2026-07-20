@@ -1,1 +1,0 @@
-/home/aitzaz/robot_ws/build/gazebo_map_creator_interface/rosidl_generator_py/gazebo_map_creator_interface/srv/_map_request.py

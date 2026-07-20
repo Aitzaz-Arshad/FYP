@@ -275,11 +275,14 @@ CMakeFiles/obstacle1.dir/src/obstacle1.cpp.o: \
  /usr/include/ignition/math6/gz/math/Triangle3.hh \
  /usr/include/ignition/math6/gz/math/Capsule.hh \
  /usr/include/ignition/math6/gz/math/detail/Capsule.hh \
- /usr/include/ignition/math6/gz/math/Inertial.hh \
- /usr/include/ignition/math6/gz/math/Pose3.hh \
- /usr/include/ignition/math6/gz/math/Color.hh \
  /usr/include/ignition/math6/gz/math/Cylinder.hh \
  /usr/include/ignition/math6/gz/math/detail/Cylinder.hh \
+ /usr/include/ignition/math6/gz/math/detail/WetVolume.hh \
+ /usr/include/ignition/math6/gz/math/Inertial.hh \
+ /usr/include/ignition/math6/gz/math/Pose3.hh \
+ /usr/include/ignition/math6/gz/math/Sphere.hh \
+ /usr/include/ignition/math6/gz/math/detail/Sphere.hh \
+ /usr/include/ignition/math6/gz/math/Color.hh \
  /usr/include/ignition/math6/gz/math/DiffDriveOdometry.hh \
  /usr/include/ignition/math6/gz/math/Ellipsoid.hh \
  /usr/include/ignition/math6/gz/math/detail/Ellipsoid.hh \
@@ -307,8 +310,6 @@ CMakeFiles/obstacle1.dir/src/obstacle1.cpp.o: \
  /usr/include/ignition/math6/gz/math/SemanticVersion.hh \
  /usr/include/ignition/math6/gz/math/SignalStats.hh \
  /usr/include/ignition/math6/gz/math/SpeedLimiter.hh \
- /usr/include/ignition/math6/gz/math/Sphere.hh \
- /usr/include/ignition/math6/gz/math/detail/Sphere.hh \
  /usr/include/ignition/math6/gz/math/SphericalCoordinates.hh \
  /usr/include/ignition/math6/gz/math/Spline.hh \
  /usr/include/ignition/math6/gz/math/Stopwatch.hh \

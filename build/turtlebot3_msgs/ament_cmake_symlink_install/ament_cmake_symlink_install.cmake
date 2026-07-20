@@ -486,6 +486,9 @@ ament_cmake_symlink_install_files("/home/aitzaz/robot_ws/src/turtlebot3_msgs" FI
 # install(FILES "/home/aitzaz/robot_ws/build/turtlebot3_msgs/rosidl_cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake" "DESTINATION" "share/turtlebot3_msgs/cmake")
 ament_cmake_symlink_install_files("/home/aitzaz/robot_ws/src/turtlebot3_msgs" FILES "/home/aitzaz/robot_ws/build/turtlebot3_msgs/rosidl_cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake" "DESTINATION" "share/turtlebot3_msgs/cmake")
 
+# install(FILES "/home/aitzaz/robot_ws/build/turtlebot3_msgs/rosidl_cmake/rosidl_cmake_aggregate_target-extras.cmake" "DESTINATION" "share/turtlebot3_msgs/cmake")
+ament_cmake_symlink_install_files("/home/aitzaz/robot_ws/src/turtlebot3_msgs" FILES "/home/aitzaz/robot_ws/build/turtlebot3_msgs/rosidl_cmake/rosidl_cmake_aggregate_target-extras.cmake" "DESTINATION" "share/turtlebot3_msgs/cmake")
+
 # install(FILES "/home/aitzaz/robot_ws/build/turtlebot3_msgs/ament_cmake_core/turtlebot3_msgsConfig.cmake" "/home/aitzaz/robot_ws/build/turtlebot3_msgs/ament_cmake_core/turtlebot3_msgsConfig-version.cmake" "DESTINATION" "share/turtlebot3_msgs/cmake")
 ament_cmake_symlink_install_files("/home/aitzaz/robot_ws/src/turtlebot3_msgs" FILES "/home/aitzaz/robot_ws/build/turtlebot3_msgs/ament_cmake_core/turtlebot3_msgsConfig.cmake" "/home/aitzaz/robot_ws/build/turtlebot3_msgs/ament_cmake_core/turtlebot3_msgsConfig-version.cmake" "DESTINATION" "share/turtlebot3_msgs/cmake")
 
