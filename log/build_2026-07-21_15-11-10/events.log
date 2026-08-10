@@ -1,0 +1,212 @@
+[0.000000] (-) TimerEvent: {}
+[0.000080] (-) JobUnselected: {'identifier': 'custom_planner'}
+[0.000105] (-) JobUnselected: {'identifier': 'gazebo_ros_2d_map'}
+[0.000116] (-) JobUnselected: {'identifier': 'mpc_controller'}
+[0.000125] (-) JobUnselected: {'identifier': 'mppi_controller'}
+[0.000133] (-) JobUnselected: {'identifier': 'turtlebot3'}
+[0.000141] (-) JobUnselected: {'identifier': 'turtlebot3_bringup'}
+[0.000148] (-) JobUnselected: {'identifier': 'turtlebot3_cartographer'}
+[0.000156] (-) JobUnselected: {'identifier': 'turtlebot3_description'}
+[0.000163] (-) JobUnselected: {'identifier': 'turtlebot3_example'}
+[0.000170] (-) JobUnselected: {'identifier': 'turtlebot3_fake_node'}
+[0.000177] (-) JobUnselected: {'identifier': 'turtlebot3_manipulation_gazebo'}
+[0.000184] (-) JobUnselected: {'identifier': 'turtlebot3_msgs'}
+[0.000192] (-) JobUnselected: {'identifier': 'turtlebot3_navigation2'}
+[0.000199] (-) JobUnselected: {'identifier': 'turtlebot3_node'}
+[0.000209] (-) JobUnselected: {'identifier': 'turtlebot3_simulations'}
+[0.000216] (-) JobUnselected: {'identifier': 'turtlebot3_teleop'}
+[0.000226] (turtlebot3_gazebo) JobQueued: {'identifier': 'turtlebot3_gazebo', 'dependencies': OrderedDict()}
+[0.001079] (turtlebot3_gazebo) JobStarted: {'identifier': 'turtlebot3_gazebo'}
+[0.035041] (turtlebot3_gazebo) JobProgress: {'identifier': 'turtlebot3_gazebo', 'progress': 'cmake'}
+[0.038918] (turtlebot3_gazebo) JobProgress: {'identifier': 'turtlebot3_gazebo', 'progress': 'build'}
+[0.038976] (turtlebot3_gazebo) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/aitzaz/robot_ws/build/turtlebot3_gazebo', '--', '-j20', '-l20'], 'cwd': '/home/aitzaz/robot_ws/build/turtlebot3_gazebo', 'env': OrderedDict([('USER', 'aitzaz'), ('SHLVL', '0'), ('HOME', '/home/aitzaz'), ('OLDPWD', '/mnt/c'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('LOGNAME', 'aitzaz'), ('NAME', 'Aitzaz-Arshad'), ('WSL_INTEROP', '/run/WSL/7384_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('TERM', 'xterm-256color'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/aitza/.gemini/antigravity/bin:/mnt/c/Users/aitza/AppData/Roaming/Antigravity/bin:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Files/fortran/bin/Intel64:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64_win/mpirt:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64_win/compiler:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/MATLAB/R2022a/runtime/win64:/mnt/c/Program Files/MATLAB/R2022a/bin:/mnt/c/Program Files/MiKTeX/miktex/bin/x64/:/mnt/c/Program Files/Microsoft SQL Server/110/Tools/Binn/:/mnt/c/Users/aitza/.local/bin:/mnt/c/Users/aitza/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/aitza/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/aitza/AppData/Local/Programs/Ollama:/mnt/c/src/flutter/bin:/mnt/c/Users/aitza/AppData/Local/Python/bin:/mnt/c/Users/aitza/AppData/Local/Programs/cursor/resources/app/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('SHELL', '/bin/bash'), ('PWD', '/home/aitzaz/robot_ws/build/turtlebot3_gazebo'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', '')]), 'shell': False}
+[0.101178] (-) TimerEvent: {}
+[0.203568] (-) TimerEvent: {}
+[0.306205] (-) TimerEvent: {}
+[0.409316] (-) TimerEvent: {}
+[0.423847] (turtlebot3_gazebo) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target turtlebot3_drive\n'}
+[0.427774] (turtlebot3_gazebo) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target obstacle1\n'}
+[0.428018] (turtlebot3_gazebo) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target obstacles\n'}
+[0.428550] (turtlebot3_gazebo) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target obstacle2\n'}
+[0.428635] (turtlebot3_gazebo) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target traffic_light_plugin\n'}
+[0.429137] (turtlebot3_gazebo) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target traffic_bar_plugin\n'}
+[0.511243] (-) TimerEvent: {}
+[0.561698] (turtlebot3_gazebo) StdoutLine: {'line': b'[ 16%] Built target turtlebot3_drive\n'}
+[0.612893] (-) TimerEvent: {}
+[0.644394] (turtlebot3_gazebo) StdoutLine: {'line': b'[ 41%] Built target traffic_light_plugin\n'}
+[0.645379] (turtlebot3_gazebo) StdoutLine: {'line': b'[ 50%] Built target obstacle2\n'}
+[0.645482] (turtlebot3_gazebo) StdoutLine: {'line': b'[ 66%] Built target obstacle1\n'}
+[0.645522] (turtlebot3_gazebo) StdoutLine: {'line': b'[ 83%] Built target traffic_bar_plugin\n'}
+[0.646155] (turtlebot3_gazebo) StdoutLine: {'line': b'[100%] Built target obstacles\n'}
+[0.657715] (turtlebot3_gazebo) CommandEnded: {'returncode': 0}
+[0.659707] (turtlebot3_gazebo) JobProgress: {'identifier': 'turtlebot3_gazebo', 'progress': 'install'}
+[0.671395] (turtlebot3_gazebo) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/aitzaz/robot_ws/build/turtlebot3_gazebo'], 'cwd': '/home/aitzaz/robot_ws/build/turtlebot3_gazebo', 'env': OrderedDict([('USER', 'aitzaz'), ('SHLVL', '0'), ('HOME', '/home/aitzaz'), ('OLDPWD', '/mnt/c'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('LOGNAME', 'aitzaz'), ('NAME', 'Aitzaz-Arshad'), ('WSL_INTEROP', '/run/WSL/7384_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('TERM', 'xterm-256color'), ('PATH', '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/aitza/.gemini/antigravity/bin:/mnt/c/Users/aitza/AppData/Roaming/Antigravity/bin:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Files/fortran/bin/Intel64:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64_win/mpirt:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64_win/compiler:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/MATLAB/R2022a/runtime/win64:/mnt/c/Program Files/MATLAB/R2022a/bin:/mnt/c/Program Files/MiKTeX/miktex/bin/x64/:/mnt/c/Program Files/Microsoft SQL Server/110/Tools/Binn/:/mnt/c/Users/aitza/.local/bin:/mnt/c/Users/aitza/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/aitza/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/aitza/AppData/Local/Programs/Ollama:/mnt/c/src/flutter/bin:/mnt/c/Users/aitza/AppData/Local/Python/bin:/mnt/c/Users/aitza/AppData/Local/Programs/cursor/resources/app/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('SHELL', '/bin/bash'), ('PWD', '/home/aitzaz/robot_ws/build/turtlebot3_gazebo'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', '')]), 'shell': False}
+[0.679611] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.681140] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.685001] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/turtlebot3_drive\n'}
+[0.685910] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/empty_world.launch.py\n'}
+[0.686624] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/multi_robot.launch.py\n'}
+[0.687210] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/multi_spawn_turtlebot3.launch.py\n'}
+[0.687977] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/my_sim_world.launch.py\n'}
+[0.688392] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/robot_state_publisher.launch.py\n'}
+[0.688879] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/spawn_turtlebot3.launch.py\n'}
+[0.690211] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/test.launch.py\n'}
+[0.690267] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_autorace_2020.launch.py\n'}
+[0.690784] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage1.launch.py\n'}
+[0.691363] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage2.launch.py\n'}
+[0.691740] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage3.launch.py\n'}
+[0.692273] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage4.launch.py\n'}
+[0.692838] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_house.launch.py\n'}
+[0.693910] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_world.launch.py\n'}
+[0.696168] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/checker/materials/checker.png\n'}
+[0.696634] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/checker/materials/scripts/checker.material\n'}
+[0.697561] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/checker/materials/textures/checker.png\n'}
+[0.698284] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/checker/model.config\n'}
+[0.698803] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/checker/model.sdf\n'}
+[0.699560] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/course/materials/scripts/course.material\n'}
+[0.700178] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/course/materials/textures/course.png\n'}
+[0.700861] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/course/model.config\n'}
+[0.701244] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/course/model.sdf\n'}
+[0.702530] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_bar/materials/scripts/traffic_bar.material\n'}
+[0.703078] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_bar/materials/textures/traffic_bar.png\n'}
+[0.703727] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_bar/model.config\n'}
+[0.704274] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_bar/model.sdf\n'}
+[0.705228] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_construction/materials/scripts/traffic_construction.material\n'}
+[0.705603] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_construction/materials/textures/traffic_construction.png\n'}
+[0.706489] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_construction/model.config\n'}
+[0.707058] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_construction/model.sdf\n'}
+[0.707841] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_intersection/materials/scripts/traffic_intersection.material\n'}
+[0.708383] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_intersection/materials/textures/traffic_intersection.png\n'}
+[0.708848] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_intersection/model.config\n'}
+[0.709685] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_intersection/model.sdf\n'}
+[0.710210] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_left/materials/scripts/traffic_is_left.material\n'}
+[0.711092] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_left/materials/textures/traffic_left.png\n'}
+[0.712047] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_left/model.config\n'}
+[0.712703] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_left/model.sdf\n'}
+[0.712971] (-) TimerEvent: {}
+[0.713404] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/materials/scripts/traffic_light.material\n'}
+[0.713882] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/materials/textures/traffic_light.png\n'}
+[0.714465] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/materials/textures/traffic_light_green.png\n'}
+[0.714961] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/materials/textures/traffic_light_red.png\n'}
+[0.716120] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/materials/textures/traffic_light_yellow.png\n'}
+[0.716723] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/model.config\n'}
+[0.717545] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/model.sdf\n'}
+[0.718405] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_noentry/materials/scripts/traffic_noentry.material\n'}
+[0.719047] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_noentry/materials/textures/traffic_noentry.png\n'}
+[0.719813] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_noentry/model.config\n'}
+[0.720610] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_noentry/model.sdf\n'}
+[0.721026] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_parking/materials/scripts/traffic_parking.material\n'}
+[0.721599] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_parking/materials/textures/traffic_parking.png\n'}
+[0.722362] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_parking/model.config\n'}
+[0.723050] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_parking/model.sdf\n'}
+[0.723608] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_pl_left/materials/scripts/traffic_pl_left.material\n'}
+[0.724240] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_pl_left/materials/textures/traffic_pl_left.png\n'}
+[0.724885] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_pl_left/model.config\n'}
+[0.725713] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_pl_left/model.sdf\n'}
+[0.726386] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_right/materials/scripts/traffic_right.material\n'}
+[0.727134] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_right/materials/textures/traffic_right.png\n'}
+[0.728087] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_right/model.config\n'}
+[0.728556] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_right/model.sdf\n'}
+[0.729054] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_stop/materials/scripts/traffic_stop.material\n'}
+[0.729815] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_stop/materials/textures/traffic_stop.png\n'}
+[0.730329] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_stop/model.config\n'}
+[0.731127] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_stop/model.sdf\n'}
+[0.731422] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_tunnel/materials/scripts/tunnel.material\n'}
+[0.731868] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_tunnel/materials/textures/tunnel.png\n'}
+[0.732358] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_tunnel/model.config\n'}
+[0.733841] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_tunnel/model.sdf\n'}
+[0.733942] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger/model-1_4.sdf\n'}
+[0.734566] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger/model.config\n'}
+[0.735096] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger/model.sdf\n'}
+[0.735983] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger_cam/model-1_4.sdf\n'}
+[0.736374] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger_cam/model.config\n'}
+[0.737116] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger_cam/model.sdf\n'}
+[0.737750] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/bases/burger_base.stl\n'}
+[0.738626] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/bases/waffle_base.stl\n'}
+[0.739191] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/bases/waffle_pi_base.stl\n'}
+[0.739713] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/burger_base.dae\n'}
+[0.740519] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/lds.dae\n'}
+[0.741588] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/r200.dae\n'}
+[0.742387] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/astra.dae\n'}
+[0.743038] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/astra.jpg\n'}
+[0.743891] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/lds.stl\n'}
+[0.744629] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/r200.dae\n'}
+[0.745287] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/r200.jpg\n'}
+[0.746102] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/tire.dae\n'}
+[0.746576] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/waffle_base.dae\n'}
+[0.747424] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/waffle_pi_base.dae\n'}
+[0.748484] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/wheels/left_tire.stl\n'}
+[0.749236] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/wheels/right_tire.stl\n'}
+[0.749965] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/model.config\n'}
+[0.750386] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/goal_box/model.config\n'}
+[0.750706] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/goal_box/model.sdf\n'}
+[0.751375] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/inner_walls/model.config\n'}
+[0.752110] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/inner_walls/model.sdf\n'}
+[0.752599] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/model.config\n'}
+[0.753275] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/model.sdf\n'}
+[0.753802] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle1/model.config\n'}
+[0.755342] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle1/model.sdf\n'}
+[0.755471] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle2/model.config\n'}
+[0.756006] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle2/model.sdf\n'}
+[0.756896] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacles/model.config\n'}
+[0.757192] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacles/model.sdf\n'}
+[0.757890] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/model.config\n'}
+[0.758276] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/model.sdf\n'}
+[0.758892] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle/model-1_4.sdf\n'}
+[0.759906] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle/model.config\n'}
+[0.760212] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle/model.sdf\n'}
+[0.760669] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle_pi/model-1_4_.sdf\n'}
+[0.761035] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle_pi/model.config\n'}
+[0.761689] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle_pi/model.sdf\n'}
+[0.762897] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/meshes/hexagon.dae\n'}
+[0.763392] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/meshes/wall.dae\n'}
+[0.764321] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model-1_4.sdf\n'}
+[0.764947] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model.config\n'}
+[0.765554] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model.sdf\n'}
+[0.766014] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//rviz/tb3_gazebo.rviz\n'}
+[0.766690] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/common_properties.urdf\n'}
+[0.767925] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_burger.urdf\n'}
+[0.768434] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_burger_cam.urdf\n'}
+[0.769211] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_waffle.urdf\n'}
+[0.770101] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_waffle_pi.urdf\n'}
+[0.770861] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/delivery_env_tb3.world\n'}
+[0.771394] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/delivery_office.world\n'}
+[0.772027] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/empty_world.world\n'}
+[0.772714] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/fake.world\n'}
+[0.773405] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/my_sim_world\n'}
+[0.773957] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/my_sim_world.world\n'}
+[0.774227] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/test.world\n'}
+[0.774686] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_autorace_2020.world\n'}
+[0.775336] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage1.world\n'}
+[0.775947] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage2.world\n'}
+[0.776661] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage3.world\n'}
+[0.777354] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage4.world\n'}
+[0.778029] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_house.world\n'}
+[0.778549] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_world.world\n'}
+[0.779847] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacle1.hpp\n'}
+[0.780280] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacle2.hpp\n'}
+[0.780936] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacles.hpp\n'}
+[0.781970] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/traffic_bar_plugin.hpp\n'}
+[0.782058] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/traffic_light_plugin.hpp\n'}
+[0.782611] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/turtlebot3_drive.hpp\n'}
+[0.784349] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/ament_index/resource_index/package_run_dependencies/turtlebot3_gazebo\n'}
+[0.784959] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/ament_index/resource_index/parent_prefix_path/turtlebot3_gazebo\n'}
+[0.785743] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/ament_prefix_path.sh\n'}
+[0.785949] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/ament_prefix_path.dsv\n'}
+[0.786574] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/path.sh\n'}
+[0.786653] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/path.dsv\n'}
+[0.786963] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.bash\n'}
+[0.787735] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.sh\n'}
+[0.788368] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.zsh\n'}
+[0.788442] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.dsv\n'}
+[0.789087] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/package.dsv\n'}
+[0.798743] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/ament_index/resource_index/packages/turtlebot3_gazebo\n'}
+[0.799297] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.800312] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.801004] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/turtlebot3_gazeboConfig.cmake\n'}
+[0.801671] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/turtlebot3_gazeboConfig-version.cmake\n'}
+[0.802212] (turtlebot3_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/aitzaz/robot_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/package.xml\n'}
+[0.804203] (turtlebot3_gazebo) CommandEnded: {'returncode': 0}
+[0.813334] (-) TimerEvent: {}
+[0.838601] (turtlebot3_gazebo) JobEnded: {'identifier': 'turtlebot3_gazebo', 'rc': 0}
+[0.839576] (-) EventReactorShutdown: {}

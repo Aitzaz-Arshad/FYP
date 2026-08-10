@@ -1,0 +1,4 @@
+Invoking command in '/home/aitzaz/robot_ws/build/turtlebot3_gazebo': /usr/bin/cmake --build /home/aitzaz/robot_ws/build/turtlebot3_gazebo -- -j20 -l20
+Invoked command in '/home/aitzaz/robot_ws/build/turtlebot3_gazebo' returned '0': /usr/bin/cmake --build /home/aitzaz/robot_ws/build/turtlebot3_gazebo -- -j20 -l20
+Invoking command in '/home/aitzaz/robot_ws/build/turtlebot3_gazebo': /usr/bin/cmake --install /home/aitzaz/robot_ws/build/turtlebot3_gazebo
+Invoked command in '/home/aitzaz/robot_ws/build/turtlebot3_gazebo' returned '0': /usr/bin/cmake --install /home/aitzaz/robot_ws/build/turtlebot3_gazebo
